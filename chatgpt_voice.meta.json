@@ -1,10 +1,10 @@
 {
   "source_url": "https://openai.com/chatgpt-voice.json",
-  "source_creation_time": "2026-12-05T01:30:49.256049+00:00",
-  "generated_at_utc": "2026-12-05T10:41:52Z",
-  "last_successful_fetch_at_utc": "2026-12-05T10:51:52Z",
-  "ipv4_count": 594,
+  "source_creation_time": "2026-12-05T21:31:16.426066+00:00",
+  "generated_at_utc": "2026-12-06T13:19:54Z",
+  "last_successful_fetch_at_utc": "2026-12-06T13:19:54Z",
+  "ipv4_count": 603,
   "ipv6_count": 0,
-  "total_count": 594,
-  "sha256": "ef57a13a984dab82029ecf3627f5b29c3ae51b150ffbc8f69799a9678dc49a8a"
+  "total_count": 603,
+  "sha256": "78d81c167617f2cb5ce5992954cf5ec79bc954d36def45d4b774a84039dc14fb"
 }
