@@ -1,8 +1,8 @@
 {
   "country": "RU",
   "source_url": "https://stat.ripe.net/data/country-resource-list/data.json?resource=ru",
-  "query_time": "2026-12-16T00:00:00",
-  "generated_at_utc": "2026-12-18T09:44:00Z",
-  "asn_count": 5785,
-  "sha256": "4bbce3ea3f8fb2373691f58b42d4d86012593379c5d288b0c502bf6b4537ed11"
+  "query_time": "2026-12-21T00:00:00",
+  "generated_at_utc": "2026-12-23T10:14:38Z",
+  "asn_count": 5788,
+  "sha256": "d5eddbe42721e81968f3578c2af685f85fd7371e0cf118c9e211acd1ef8df23a"
 }
