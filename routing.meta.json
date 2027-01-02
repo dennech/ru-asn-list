@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2027-01-01T11:48:31Z",
+  "generated_at_utc": "2027-01-02T10:47:52Z",
   "routing_url": "https://raw.githubusercontent.com/dennech/ru-asn-list/main/routing.conf",
   "direct_rule_count": 24,
-  "proxy_rule_count": 1783,
+  "proxy_rule_count": 1780,
   "sha256": {
     "routing.conf": "98e2d5e7c15e527f9e519f4d1da7cb2fb462fa383cd72dbf26004373e2ebf051",
     "rules/direct.list": "71f7683e278d7997bb5f4b0395e37bb48c0a0a5551e54824cda8c7a0b3cc285d",
-    "rules/proxy.list": "b0adbf07fd89f137a8d54d29a3b51fc1f9f30a1c4f7bbedef9c322a701bcad14"
+    "rules/proxy.list": "ccca53f5fc9c74f8d23c1b01444be7fb8122ca09541e5757e7e11066c787e6f5"
   },
   "sources": [
     {
